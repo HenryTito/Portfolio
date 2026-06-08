@@ -35,7 +35,12 @@ import {
   biggerIcon,
   linked,
   zap,
-  exp
+  exp,
+  proa,
+  adaptab,
+  trabalheq,
+  coms
+
  
 
 } from "../assets";
@@ -72,6 +77,22 @@ const services = [
     title: "Arquitetura de Software",
     icon: creator,
   },
+  {
+    title:"Comunicativo",
+    icon:coms,
+  },
+  {
+    title:"Trabalho em equipe",
+    icon:trabalheq,
+  },
+  {
+    title:"Proativo",
+    icon:proa,
+  },
+  {
+    title:"Adaptativo",
+    icon:adaptab,
+  }
 ];
 
 const technologies = [

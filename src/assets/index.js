@@ -44,6 +44,10 @@ import replica from './spotify.png'
 import freelancer from './jobicon.png'
 import av2 from './av2.png'
 import exp from './exp.png'
+import proa from './proa.png'
+import trabalheq from './trabalheq.png'
+import adaptab from './adaptab.png'
+import coms from './coms.png'
 
 import alura from './alr.png'
 export {
@@ -89,7 +93,12 @@ export {
   biggerIcon,
   zap,
   linked,
-  exp
+  exp,
+  proa,
+  trabalheq,
+  adaptab,
+  coms
+  
   
 
 };
