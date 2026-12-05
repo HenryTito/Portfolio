@@ -48,6 +48,7 @@ import proa from './proa.png'
 import trabalheq from './trabalheq.png'
 import adaptab from './adaptab.png'
 import coms from './coms.png'
+import defesacivil from './defesacivil.png'
 
 import alura from './alr.png'
 export {
@@ -97,7 +98,8 @@ export {
   proa,
   trabalheq,
   adaptab,
-  coms
+  coms,
+  defesacivil
   
   
 

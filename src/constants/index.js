@@ -39,7 +39,8 @@ import {
   proa,
   adaptab,
   trabalheq,
-  coms
+  coms,
+  defesacivil
 
  
 
@@ -367,6 +368,32 @@ const projects = [
     ],
     image: replica,
     source_code_link: "https://github.com/",
+  },
+  {
+    name: "Sistema de Monitoramento da Defesa Civil",
+    description:
+      `Plataforma de monitoramento e alertas de desastres naturais desenvolvida em equipe no 4º semestre da Fatec, em parceria com a Tecsus, para atender Defesas Civis municipais. Recebe telemetria de estações meteorológicas e sensores via MQTT, exibe dashboards e relatórios, dispara alertas configuráveis por limites em tempo real e conta com controle de acesso, auditoria e gestão de licitações e contratos. Desenvolvido com NestJS, Prisma, PostgreSQL, Next.js e Tailwind CSS.`,
+    tags: [
+      {
+        name: "nestjs",
+        color: "blue-text-gradient",
+      },
+      {
+        name: "nextjs",
+        color: "green-text-gradient",
+      },
+      {
+        name: "postgreSQL",
+        color: "pink-text-gradient",
+      },
+      {
+        name: "Trabalho em Equipe",
+        color: "orange-text-gradient",
+      },
+    ],
+    image: defesacivil,
+    source_code_link:
+      "https://github.com/Kernel-Panic-FatecSjc/KP-4DSM-API",
   },
 ];
 
